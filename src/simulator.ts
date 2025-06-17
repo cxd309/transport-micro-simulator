@@ -17,18 +17,25 @@ window.addEventListener("load", (event) => {
 async function loadJSON(event: Event) {
   // stop the page reload
   event.preventDefault();
-  console.log("here");
 
   // load in the data from the file
   const fileElement = document.getElementById(FILE_ID) as HTMLInputElement;
   const fileList = fileElement.files;
 
   // check there is some data there
-  if (!fileList || fileList.length < 1) return;
+  if (!fileList || fileList.length < 1) {
+    window.alert("No file selected");
+    return;
+  }
   const jsonFile: File = fileList[0];
   const fileContent: string = await readFileAsText(jsonFile);
   const parsedJSON = JSON.parse(fileContent);
-  if (isSimulatorParameters(parsedJSON)) runSim(parsedJSON);
+  if (!isSimulatorParameters(parsedJSON)) {
+    window.alert("Invalid simulation parameters");
+    return;
+  }
+
+  runSim(parsedJSON);
 }
 
 function readFileAsText(file: File): Promise<string> {
