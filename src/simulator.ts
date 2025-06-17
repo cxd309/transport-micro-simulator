@@ -11,7 +11,6 @@ const FILE_ID = "fileSelector";
 window.addEventListener("load", (event) => {
   const form = document.getElementById(FORM_ID) as HTMLFormElement;
   if (form) form.addEventListener("submit", loadJSON);
-  console.log(form);
 });
 
 async function loadJSON(event: Event) {
