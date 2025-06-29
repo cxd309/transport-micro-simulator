@@ -44,64 +44,73 @@
       </header>
       <h1>Micro Transport Simulator - Parameters</h1>
       <p>Create .json file with simulation parameters</p>
-      <form id="Simulator Parameter form">
-        <div class="mb-3">
-          <label class="form-label" for="operating-concept-select"
-            >Operating Concept</label
-          >
-          <select
-            class="form-select form-select-lg"
-            id="operating-concept-select"
-          >
-            <option value="all-stop">All-Stop</option>
-          </select>
-        </div>
+      <form id="simParameterForm">
+        <fieldset>
+          <legend>Simulation Parameters</legend>
+          <div class="form-floating mb-3">
+            <input type="text" class="form-control" id="form-simID" />
+            <label for="form-simID">Simulation Identifier</label>
+          </div>
+          <div class="form-floating mb-3">
+            <input type="number" class="form-control" id="form-runTime" />
+            <label for="form-runTime">Run time (s)</label>
+          </div>
+          <div class="form-floating mb-3">
+            <input type="number" class="form-control" id="form-timeStep" />
+            <label for="form-timeStep">Time step (s)</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Operating Concept</legend>
+          <div class="mb-3">
+            <select class="form-select form-select-lg" id="form-oc">
+              <option value="all-stop">All-Stop</option>
+            </select>
+          </div>
+        </fieldset>
+
         <fieldset class="mb-3">
           <legend>Infrastructure Layout</legend>
           <div class="form-floating mb-3">
-            <input
-              type="number"
-              class="form-control"
-              id="number-station-input"
-            />
-            <label for="number-station-input">Number of Stations</label>
+            <input type="number" class="form-control" id="form-n_stn" />
+            <label for="form-n_stn">Number of Stations</label>
           </div>
           <div class="form-floating mb-3">
-            <input
-              type="number"
-              class="form-control"
-              id="interstation-distance-input"
-            />
-            <label for="interstation-distance-input"
-              >Interstation Distance (m)</label
-            >
+            <input type="number" class="form-control" id="form-s_is" />
+            <label for="form-s_is">Interstation Distance (m)</label>
+          </div>
+          <div class="form-floating mb-3">
+            <input type="number" class="form-control" id="form-s_stn" />
+            <label for="form-s_stn">Station Length (m)</label>
           </div>
         </fieldset>
+
         <fieldset class="mb-3">
-          <legend>Vehicles</legend>
+          <legend>Services</legend>
           <div class="form-floating mb-3">
-            <input
-              type="number"
-              class="form-control"
-              id="number-services-input"
-            />
-            <label for="number-services-input">Number of Services</label>
+            <input type="number" class="form-control" id="form-n_svc" />
+            <label for="form-n_svc">Number of Services</label>
           </div>
           <div class="form-floating mb-3">
-            <input type="text" class="form-control" id="veh-name-input" />
-            <label for="veh-name-input">Vehicle Class Name</label>
+            <input type="text" class="form-control" id="form-vehName" />
+            <label for="form-vehName">Vehicle Class Name</label>
           </div>
           <div class="form-floating mb-3">
-            <input type="number" class="form-control" id="acceleration-input" />
-            <label for="acceleration-input">Acceleration (m/s/s)</label>
+            <input type="number" class="form-control" id="form-a_acc" />
+            <label for="form-a_acc">Acceleration (m/s/s)</label>
           </div>
           <div class="form-floating mb-3">
-            <input type="number" class="form-control" id="deceleration-input" />
-            <label for="deceleration-input">Deceleration (m/s/s)</label>
+            <input type="number" class="form-control" id="form-a_dcc" />
+            <label for="form-a_dcc">Deceleration (m/s/s)</label>
           </div>
           <div class="form-floating mb-3">
-            <input type="number" class="form-control" id="velocity-input" />
-            <label for="velocity-input">Max Velocity (m/s)</label>
+            <input type="number" class="form-control" id="form-v_max" />
+            <label for="form-v_max">Max Velocity (m/s)</label>
+          </div>
+          <div class="form-floating mb-3">
+            <input type="number" class="form-control" id="form-t_dwell" />
+            <label for="form-t_dwell">Dwell Time per station (s)</label>
           </div>
         </fieldset>
 

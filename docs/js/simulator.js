@@ -6,7 +6,6 @@ window.addEventListener("load", (event) => {
     const form = document.getElementById(FORM_ID);
     if (form)
         form.addEventListener("submit", loadJSON);
-    console.log(form);
 });
 async function loadJSON(event) {
     // stop the page reload
