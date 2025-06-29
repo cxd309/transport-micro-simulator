@@ -137,7 +137,7 @@ function getParams() {
         a_acc: parseFloat(document.getElementById("form-a_acc").value),
         a_dcc: parseFloat(document.getElementById("form-a_dcc").value),
         v_max: parseFloat(document.getElementById("form-v_max").value),
-        t_dwell: parseFloat(document.getElementById("form-t_dwel").value),
+        t_dwell: parseFloat(document.getElementById("form-t_dwell").value),
     };
 }
 export {};

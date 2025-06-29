@@ -196,7 +196,7 @@ function getParams(): SimulationParameterForm {
       (document.getElementById("form-v_max") as HTMLInputElement).value
     ),
     t_dwell: parseFloat(
-      (document.getElementById("form-t_dwel") as HTMLInputElement).value
+      (document.getElementById("form-t_dwell") as HTMLInputElement).value
     ),
   };
 }
